@@ -19,4 +19,5 @@ Other commands are:
 
 * To return a list of correct places with votes: ```/draco brownbag votes``` (Admin Only)
 * To get all orders placed: ``` /draco brownbag orders ``` (Admin Only)
+* To get the current winning place: ``` /draco brownbag winning ``` (Admin Only)
 * To place order: ``` /draco brownbag order {food} ```
