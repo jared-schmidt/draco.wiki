@@ -17,6 +17,6 @@
 Other commands are:
 
 
-* To return a list of correct places with votes: ```/draco brownbag votes```
+* To return a list of correct places with votes: ```/draco brownbag votes``` (Admin Only)
+* To get all orders placed: ``` /draco brownbag orders ``` (Admin Only)
 * To place order: ``` /draco brownbag order {food} ```
-* To get all orders placed: ``` /draco brownbag orders ```
