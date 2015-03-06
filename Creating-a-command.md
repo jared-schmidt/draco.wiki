@@ -2,10 +2,11 @@ First Create this. This is the call for the command:
 
 ```
 "commandName":{
-            "active":true, // If the command is active
-            "hidden":false, // Hidden from commond/help call
-            "what":"description of command",
-	“createdby”:”” // Who created the command
+        "active":true,  // If the command is active
+        "hidden":false, // Hidden from commond/help call
+        "what":"",      // description of command
+        "extra":"",     // Values that can be passed into the function
+	"createdby":""  // Who created the command
   }
 ```
 
