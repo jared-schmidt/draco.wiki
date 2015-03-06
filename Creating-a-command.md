@@ -49,10 +49,10 @@ Example:
 File1
 ```
 "gif":{
-            "active":true,
-            "hidden":false,
-            "what":"Returns gif based on text",
-            "extra": "text"
+    "active":true,
+    "hidden":false,
+    "what":"Returns gif based on text",
+    "extra": "text"
 }
 ```
 ____________________________________
