@@ -1,5 +1,5 @@
 
-**Fish -> Change of catching**
+**Fish -> Chance of catching**
 
 Blue -> 80%
 
