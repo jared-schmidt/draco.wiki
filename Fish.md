@@ -13,4 +13,4 @@
 | palomino | 7                  |
 | white    | ?                  |
 | black    | ?                  |
-| ?        | 1                  |
+| steve    | 1                  |
