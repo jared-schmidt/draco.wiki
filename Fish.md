@@ -1,12 +1,23 @@
 
 **Fish -> Chance of catching**
 
-Blue -> 80%
 
-Gold -> 3%
+blue -> 80
 
-Red -> 70%
+gold -> 4
 
-blue -> 50%
+red -> 70
 
-pink -> 13%
+pink -> 13
+
+rainbow -> 18
+
+boot -> 99
+
+bottle -> 98
+
+silver -> 5
+
+clear -> ?
+
+purple -> 43
