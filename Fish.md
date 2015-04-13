@@ -21,3 +21,11 @@ silver -> 5
 clear -> ?
 
 purple -> 43
+
+palomino -> 7
+
+white -> ?
+
+black -> ?
+
+? -> 1
