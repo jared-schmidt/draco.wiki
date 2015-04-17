@@ -6,7 +6,11 @@
 * jump
 * yahoo
 * 77days
-
+* roar
+* clock
+* thunder
+* error
+* bell
 
 
 
