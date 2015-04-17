@@ -22,6 +22,10 @@
 * yes
 * ants
 * gong
+* goodbye
+* cnlps
+* bye
+
 
 
 _Mario Sounds from http://themushroomkingdom.net/media/smb/wav_
