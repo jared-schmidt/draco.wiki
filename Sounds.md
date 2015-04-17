@@ -14,7 +14,12 @@
 * yep
 * lawandorder
 * indeed
-
+* danger
+* shallow
+* shutup
+* 1days
+* no
+* yes
 
 
 _Mario Sounds from http://themushroomkingdom.net/media/smb/wav_
