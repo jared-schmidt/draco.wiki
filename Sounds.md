@@ -25,7 +25,7 @@
 * goodbye
 * cnlps
 * bye
-
+* scrach
 
 
 _Mario Sounds from http://themushroomkingdom.net/media/smb/wav_
