@@ -1,3 +1,7 @@
+call -> `/draco sound {sound}`
+
+**Sounds**
+
 * died
 * train
 * gameover
@@ -35,6 +39,5 @@
 * mmkay
 * panda
 
-_Mario Sounds from http://themushroomkingdom.net/media/smb/wav_
 
-_Others from http://www.youtube.com/_
+**NOTE:** _To be able to hear sounds dracobot.meteor.com must be open_
