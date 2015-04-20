@@ -38,6 +38,12 @@ call -> `/draco sound {sound}`
 * drumroll
 * mmkay
 * panda
-
+* hero
+* fault
+* dumb
+* donthate
+* bubblegum
+* king
+* slacker
 
 **NOTE:** _To be able to hear sounds dracobot.meteor.com must be open_
