@@ -46,5 +46,7 @@ call -> `/draco sound {sound}`
 * king
 * slacker
 * fanfare
+* chewbacca
+
 
 **NOTE:** _To be able to hear sounds dracobot.meteor.com must be open_
