@@ -47,6 +47,9 @@ call -> `/draco sound {sound}`
 * slacker
 * fanfare
 * chewbacca
-
+* medic
+* fedup
+* bs
+* sheep
 
 **NOTE:** _To be able to hear sounds dracobot.meteor.com must be open_
