@@ -51,5 +51,8 @@ call -> `/draco sound {sound}`
 * fedup
 * bs
 * sheep
+* bubbles
+* glub
+* horse
 
 **NOTE:** _To be able to hear sounds dracobot.meteor.com must be open_
