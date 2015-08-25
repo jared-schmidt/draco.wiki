@@ -27,7 +27,7 @@ call -> `/draco sound {sound}`
 * ants
 * gong
 * goodbye
-* cnlps
+* cnlps or netflix
 * bye
 * scrach
 * inception
